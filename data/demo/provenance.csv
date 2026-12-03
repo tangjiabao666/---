@@ -1,0 +1,41 @@
+assignment_id,submission_id,origin_family,derived_from,transformation,notes,reviewer
+q01,s01,family_A,,original,Independent baseline solution A,member_C
+q01,s02,family_A,s01,rename_format,Renamed identifiers and added comments,member_C
+q01,s03,family_A,s01,structural_edit,Refactored control flow / helper extraction,member_C
+q01,s04,family_B,,original,Independent baseline solution B (or template-heavy in q05),member_C
+q01,s05,family_B,s04,rename_format,Renamed identifiers and added comments,member_C
+q01,s06,family_B,s04,structural_edit,Refactored algorithm/control flow,member_C
+q01,s07,idiom_C,,original,Standalone concise idiomatic solution C,member_C
+q01,s08,idiom_D,,original,Standalone concise idiomatic solution D,member_C
+q02,s01,family_A,,original,Independent baseline solution A,member_C
+q02,s02,family_A,s01,rename_format,Renamed identifiers and added comments,member_C
+q02,s03,family_A,s01,structural_edit,Refactored control flow / helper extraction,member_C
+q02,s04,family_B,,original,Independent baseline solution B (or template-heavy in q05),member_C
+q02,s05,family_B,s04,rename_format,Renamed identifiers and added comments,member_C
+q02,s06,family_B,s04,structural_edit,Refactored algorithm/control flow,member_C
+q02,s07,idiom_C,,original,Standalone concise idiomatic solution C,member_C
+q02,s08,idiom_D,,original,Standalone concise idiomatic solution D,member_C
+q03,s01,family_A,,original,Independent baseline solution A,member_C
+q03,s02,family_A,s01,rename_format,Renamed identifiers and added comments,member_C
+q03,s03,family_A,s01,structural_edit,Refactored control flow / helper extraction,member_C
+q03,s04,family_B,,original,Independent baseline solution B (or template-heavy in q05),member_C
+q03,s05,family_B,s04,rename_format,Renamed identifiers and added comments,member_C
+q03,s06,family_B,s04,structural_edit,Refactored algorithm/control flow,member_C
+q03,s07,idiom_C,,original,Standalone concise idiomatic solution C,member_C
+q03,s08,idiom_D,,original,Standalone concise idiomatic solution D,member_C
+q04,s01,family_A,,original,Independent baseline solution A,member_C
+q04,s02,family_A,s01,rename_format,Renamed identifiers and added comments,member_C
+q04,s03,family_A,s01,structural_edit,Refactored control flow / helper extraction,member_C
+q04,s04,family_B,,original,Independent baseline solution B (or template-heavy in q05),member_C
+q04,s05,family_B,s04,rename_format,Renamed identifiers and added comments,member_C
+q04,s06,family_B,s04,structural_edit,Refactored algorithm/control flow,member_C
+q04,s07,idiom_C,,original,Standalone concise idiomatic solution C,member_C
+q04,s08,idiom_D,,original,Standalone concise idiomatic solution D,member_C
+q05,s01,family_A,,original,Independent baseline solution A,member_C
+q05,s02,family_A,s01,rename_format,Renamed identifiers and added comments,member_C
+q05,s03,family_A,s01,structural_edit,Refactored control flow / helper extraction,member_C
+q05,s04,family_B,,original,Independent baseline solution B (or template-heavy in q05),member_C
+q05,s05,family_B,s04,rename_format,Renamed identifiers and added comments,member_C
+q05,s06,family_B,s04,structural_edit,Refactored algorithm/control flow,member_C
+q05,s07,idiom_C,,original,Standalone concise idiomatic solution C,member_C
+q05,s08,idiom_D,,original,Standalone concise idiomatic solution D,member_C
