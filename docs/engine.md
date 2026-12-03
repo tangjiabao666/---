@@ -1,6 +1,6 @@
 # 检测引擎模块说明（`codesim/engine.py`）
 
-- **负责人**：组员 A（分支 `feat/detection-engine`）
+- **负责人**：组员 A（[原始合并记录](https://github.com/tangjiabao666/---/pull/1)）
 - **职责范围**：静态解析 Python 源码、词法规范化、k-gram 窗口索引与原始行号保留、去模板前后 Jaccard 相似度评分及复核证据提取。
 - **依赖环境**：Python 3.11+，仅使用标准库（`ast`、`dataclasses`、`io`、`keyword`、`pathlib`、`tokenize`）。
 

@@ -1,0 +1,3494 @@
+{
+  "schema_version": 1,
+  "config": {
+    "k": 5,
+    "min_features": 3,
+    "threshold": 0.4,
+    "template_id": "template.py"
+  },
+  "submissions": [
+    "s01.py",
+    "s02.py",
+    "s03.py",
+    "s04.py",
+    "s05.py",
+    "s06.py",
+    "s07.py",
+    "s08.py"
+  ],
+  "skipped": [],
+  "pairs": [
+    {
+      "left_id": "s01.py",
+      "right_id": "s02.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 1.0,
+        "left_features": 202,
+        "right_features": 202,
+        "shared_features": 202,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 1.0,
+        "left_features": 94,
+        "right_features": 94,
+        "shared_features": 94,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              17,
+              18
+            ],
+            "right_lines": [
+              17,
+              18
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              18
+            ],
+            "right_lines": [
+              18,
+              18
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              19
+            ],
+            "right_lines": [
+              18,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              19
+            ],
+            "right_lines": [
+              19,
+              19
+            ]
+          }
+        ],
+        "flagged": true
+      }
+    },
+    {
+      "left_id": "s04.py",
+      "right_id": "s05.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 1.0,
+        "left_features": 168,
+        "right_features": 168,
+        "shared_features": 168,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 1.0,
+        "left_features": 60,
+        "right_features": 60,
+        "shared_features": 60,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              19
+            ],
+            "right_lines": [
+              18,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              19
+            ],
+            "right_lines": [
+              19,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              20
+            ],
+            "right_lines": [
+              19,
+              20
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              20,
+              20
+            ]
+          }
+        ],
+        "flagged": true
+      }
+    },
+    {
+      "left_id": "s07.py",
+      "right_id": "s08.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 1.0,
+        "left_features": 75,
+        "right_features": 75,
+        "shared_features": 75,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 1.0,
+        "left_features": 50,
+        "right_features": 50,
+        "shared_features": 50,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              4
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          }
+        ],
+        "flagged": true
+      }
+    },
+    {
+      "left_id": "s04.py",
+      "right_id": "s06.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.594017094017094,
+        "left_features": 168,
+        "right_features": 205,
+        "shared_features": 139,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.24603174603174602,
+        "left_features": 60,
+        "right_features": 97,
+        "shared_features": 31,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              19
+            ],
+            "right_lines": [
+              24,
+              24
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              20
+            ],
+            "right_lines": [
+              28,
+              29
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              29,
+              29
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              20,
+              20
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s05.py",
+      "right_id": "s06.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.594017094017094,
+        "left_features": 168,
+        "right_features": 205,
+        "shared_features": 139,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.24603174603174602,
+        "left_features": 60,
+        "right_features": 97,
+        "shared_features": 31,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              19
+            ],
+            "right_lines": [
+              24,
+              24
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              20
+            ],
+            "right_lines": [
+              28,
+              29
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              29,
+              29
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              20,
+              20
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s03.py",
+      "right_id": "s07.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.22580645161290322,
+        "left_features": 191,
+        "right_features": 75,
+        "shared_features": 49,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.22018348623853212,
+        "left_features": 83,
+        "right_features": 50,
+        "shared_features": 24,
+        "evidence": [
+          {
+            "left_lines": [
+              21,
+              22
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              22
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              23,
+              24
+            ],
+            "right_lines": [
+              4,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              24,
+              24
+            ],
+            "right_lines": [
+              8,
+              8
+            ]
+          },
+          {
+            "left_lines": [
+              24,
+              24
+            ],
+            "right_lines": [
+              5,
+              5
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s03.py",
+      "right_id": "s08.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.22580645161290322,
+        "left_features": 191,
+        "right_features": 75,
+        "shared_features": 49,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.22018348623853212,
+        "left_features": 83,
+        "right_features": 50,
+        "shared_features": 24,
+        "evidence": [
+          {
+            "left_lines": [
+              21,
+              22
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              22
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              23,
+              24
+            ],
+            "right_lines": [
+              4,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              24,
+              24
+            ],
+            "right_lines": [
+              8,
+              8
+            ]
+          },
+          {
+            "left_lines": [
+              24,
+              24
+            ],
+            "right_lines": [
+              5,
+              5
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s01.py",
+      "right_id": "s06.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.5358490566037736,
+        "left_features": 202,
+        "right_features": 205,
+        "shared_features": 142,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.21656050955414013,
+        "left_features": 94,
+        "right_features": 97,
+        "shared_features": 34,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              17,
+              18
+            ],
+            "right_lines": [
+              17,
+              18
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              18
+            ],
+            "right_lines": [
+              18,
+              18
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              19
+            ],
+            "right_lines": [
+              18,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              19
+            ],
+            "right_lines": [
+              19,
+              19
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s02.py",
+      "right_id": "s06.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.5358490566037736,
+        "left_features": 202,
+        "right_features": 205,
+        "shared_features": 142,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.21656050955414013,
+        "left_features": 94,
+        "right_features": 97,
+        "shared_features": 34,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              17,
+              18
+            ],
+            "right_lines": [
+              17,
+              18
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              18
+            ],
+            "right_lines": [
+              18,
+              18
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              19
+            ],
+            "right_lines": [
+              18,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              19
+            ],
+            "right_lines": [
+              19,
+              19
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s01.py",
+      "right_id": "s07.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.2096069868995633,
+        "left_features": 202,
+        "right_features": 75,
+        "shared_features": 48,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.19008264462809918,
+        "left_features": 94,
+        "right_features": 50,
+        "shared_features": 23,
+        "evidence": [
+          {
+            "left_lines": [
+              17,
+              18
+            ],
+            "right_lines": [
+              4,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              18
+            ],
+            "right_lines": [
+              5,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              8,
+              8
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              21
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              22
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s01.py",
+      "right_id": "s08.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.2096069868995633,
+        "left_features": 202,
+        "right_features": 75,
+        "shared_features": 48,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.19008264462809918,
+        "left_features": 94,
+        "right_features": 50,
+        "shared_features": 23,
+        "evidence": [
+          {
+            "left_lines": [
+              17,
+              18
+            ],
+            "right_lines": [
+              4,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              18
+            ],
+            "right_lines": [
+              5,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              8,
+              8
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              21
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              22
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s02.py",
+      "right_id": "s07.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.2096069868995633,
+        "left_features": 202,
+        "right_features": 75,
+        "shared_features": 48,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.19008264462809918,
+        "left_features": 94,
+        "right_features": 50,
+        "shared_features": 23,
+        "evidence": [
+          {
+            "left_lines": [
+              17,
+              18
+            ],
+            "right_lines": [
+              4,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              18
+            ],
+            "right_lines": [
+              5,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              21
+            ],
+            "right_lines": [
+              8,
+              8
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              22
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              23
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s02.py",
+      "right_id": "s08.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.2096069868995633,
+        "left_features": 202,
+        "right_features": 75,
+        "shared_features": 48,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.19008264462809918,
+        "left_features": 94,
+        "right_features": 50,
+        "shared_features": 23,
+        "evidence": [
+          {
+            "left_lines": [
+              17,
+              18
+            ],
+            "right_lines": [
+              4,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              18
+            ],
+            "right_lines": [
+              5,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              21
+            ],
+            "right_lines": [
+              8,
+              8
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              22
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              23
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s01.py",
+      "right_id": "s03.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.5232558139534884,
+        "left_features": 202,
+        "right_features": 191,
+        "shared_features": 135,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.18,
+        "left_features": 94,
+        "right_features": 83,
+        "shared_features": 27,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              27,
+              27
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              25,
+              25
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              21
+            ],
+            "right_lines": [
+              21,
+              22
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              21
+            ],
+            "right_lines": [
+              27,
+              27
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s02.py",
+      "right_id": "s03.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.5232558139534884,
+        "left_features": 202,
+        "right_features": 191,
+        "shared_features": 135,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.18,
+        "left_features": 94,
+        "right_features": 83,
+        "shared_features": 27,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              21
+            ],
+            "right_lines": [
+              27,
+              27
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              21
+            ],
+            "right_lines": [
+              25,
+              25
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              22
+            ],
+            "right_lines": [
+              21,
+              22
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              22
+            ],
+            "right_lines": [
+              27,
+              27
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s04.py",
+      "right_id": "s07.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.1796116504854369,
+        "left_features": 168,
+        "right_features": 75,
+        "shared_features": 37,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.12244897959183673,
+        "left_features": 60,
+        "right_features": 50,
+        "shared_features": 12,
+        "evidence": [
+          {
+            "left_lines": [
+              18,
+              19
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              19
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              20
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              23
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s04.py",
+      "right_id": "s08.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.1796116504854369,
+        "left_features": 168,
+        "right_features": 75,
+        "shared_features": 37,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.12244897959183673,
+        "left_features": 60,
+        "right_features": 50,
+        "shared_features": 12,
+        "evidence": [
+          {
+            "left_lines": [
+              18,
+              19
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              19
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              20
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              23
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s05.py",
+      "right_id": "s07.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.1796116504854369,
+        "left_features": 168,
+        "right_features": 75,
+        "shared_features": 37,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.12244897959183673,
+        "left_features": 60,
+        "right_features": 50,
+        "shared_features": 12,
+        "evidence": [
+          {
+            "left_lines": [
+              18,
+              19
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              19
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              20
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              23
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s05.py",
+      "right_id": "s08.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.1796116504854369,
+        "left_features": 168,
+        "right_features": 75,
+        "shared_features": 37,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.12244897959183673,
+        "left_features": 60,
+        "right_features": 50,
+        "shared_features": 12,
+        "evidence": [
+          {
+            "left_lines": [
+              18,
+              19
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              19
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              19,
+              20
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              20
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              23
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s06.py",
+      "right_id": "s07.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.15702479338842976,
+        "left_features": 205,
+        "right_features": 75,
+        "shared_features": 38,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.09701492537313433,
+        "left_features": 97,
+        "right_features": 50,
+        "shared_features": 13,
+        "evidence": [
+          {
+            "left_lines": [
+              17,
+              18
+            ],
+            "right_lines": [
+              4,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              18
+            ],
+            "right_lines": [
+              5,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              21
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              21
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              24,
+              24
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s06.py",
+      "right_id": "s08.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.15702479338842976,
+        "left_features": 205,
+        "right_features": 75,
+        "shared_features": 38,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              3,
+              4
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.09701492537313433,
+        "left_features": 97,
+        "right_features": 50,
+        "shared_features": 13,
+        "evidence": [
+          {
+            "left_lines": [
+              17,
+              18
+            ],
+            "right_lines": [
+              4,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              18,
+              18
+            ],
+            "right_lines": [
+              5,
+              5
+            ]
+          },
+          {
+            "left_lines": [
+              20,
+              21
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              21
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              24,
+              24
+            ],
+            "right_lines": [
+              4,
+              4
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s03.py",
+      "right_id": "s04.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.502092050209205,
+        "left_features": 191,
+        "right_features": 168,
+        "shared_features": 120,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.0916030534351145,
+        "left_features": 83,
+        "right_features": 60,
+        "shared_features": 12,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              22
+            ],
+            "right_lines": [
+              25,
+              25
+            ]
+          },
+          {
+            "left_lines": [
+              23,
+              24
+            ],
+            "right_lines": [
+              26,
+              27
+            ]
+          },
+          {
+            "left_lines": [
+              26,
+              27
+            ],
+            "right_lines": [
+              19,
+              20
+            ]
+          },
+          {
+            "left_lines": [
+              27,
+              27
+            ],
+            "right_lines": [
+              20,
+              20
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s03.py",
+      "right_id": "s05.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.502092050209205,
+        "left_features": 191,
+        "right_features": 168,
+        "shared_features": 120,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.0916030534351145,
+        "left_features": 83,
+        "right_features": 60,
+        "shared_features": 12,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              22
+            ],
+            "right_lines": [
+              25,
+              25
+            ]
+          },
+          {
+            "left_lines": [
+              23,
+              24
+            ],
+            "right_lines": [
+              26,
+              27
+            ]
+          },
+          {
+            "left_lines": [
+              26,
+              27
+            ],
+            "right_lines": [
+              19,
+              20
+            ]
+          },
+          {
+            "left_lines": [
+              27,
+              27
+            ],
+            "right_lines": [
+              20,
+              20
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s03.py",
+      "right_id": "s06.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.45054945054945056,
+        "left_features": 191,
+        "right_features": 205,
+        "shared_features": 123,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.09090909090909091,
+        "left_features": 83,
+        "right_features": 97,
+        "shared_features": 15,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              22
+            ],
+            "right_lines": [
+              20,
+              21
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              22
+            ],
+            "right_lines": [
+              21,
+              21
+            ]
+          },
+          {
+            "left_lines": [
+              23,
+              24
+            ],
+            "right_lines": [
+              24,
+              25
+            ]
+          },
+          {
+            "left_lines": [
+              25,
+              25
+            ],
+            "right_lines": [
+              20,
+              20
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s01.py",
+      "right_id": "s04.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.48,
+        "left_features": 202,
+        "right_features": 168,
+        "shared_features": 120,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.08450704225352113,
+        "left_features": 94,
+        "right_features": 60,
+        "shared_features": 12,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              22
+            ],
+            "right_lines": [
+              18,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              22
+            ],
+            "right_lines": [
+              19,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              23
+            ],
+            "right_lines": [
+              26,
+              27
+            ]
+          },
+          {
+            "left_lines": [
+              26,
+              27
+            ],
+            "right_lines": [
+              19,
+              20
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s01.py",
+      "right_id": "s05.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.48,
+        "left_features": 202,
+        "right_features": 168,
+        "shared_features": 120,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.08450704225352113,
+        "left_features": 94,
+        "right_features": 60,
+        "shared_features": 12,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              21,
+              22
+            ],
+            "right_lines": [
+              18,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              22
+            ],
+            "right_lines": [
+              19,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              23
+            ],
+            "right_lines": [
+              26,
+              27
+            ]
+          },
+          {
+            "left_lines": [
+              26,
+              27
+            ],
+            "right_lines": [
+              19,
+              20
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s02.py",
+      "right_id": "s04.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.48,
+        "left_features": 202,
+        "right_features": 168,
+        "shared_features": 120,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.08450704225352113,
+        "left_features": 94,
+        "right_features": 60,
+        "shared_features": 12,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              23
+            ],
+            "right_lines": [
+              18,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              23,
+              23
+            ],
+            "right_lines": [
+              19,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              23,
+              24
+            ],
+            "right_lines": [
+              26,
+              27
+            ]
+          },
+          {
+            "left_lines": [
+              27,
+              28
+            ],
+            "right_lines": [
+              19,
+              20
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    },
+    {
+      "left_id": "s02.py",
+      "right_id": "s05.py",
+      "unmasked": {
+        "status": "ok",
+        "score": 0.48,
+        "left_features": 202,
+        "right_features": 168,
+        "shared_features": 120,
+        "evidence": [
+          {
+            "left_lines": [
+              1,
+              1
+            ],
+            "right_lines": [
+              1,
+              1
+            ]
+          },
+          {
+            "left_lines": [
+              1,
+              2
+            ],
+            "right_lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              2
+            ],
+            "right_lines": [
+              2,
+              2
+            ]
+          },
+          {
+            "left_lines": [
+              2,
+              3
+            ],
+            "right_lines": [
+              2,
+              3
+            ]
+          },
+          {
+            "left_lines": [
+              3,
+              3
+            ],
+            "right_lines": [
+              3,
+              3
+            ]
+          }
+        ],
+        "flagged": true
+      },
+      "masked": {
+        "status": "ok",
+        "score": 0.08450704225352113,
+        "left_features": 94,
+        "right_features": 60,
+        "shared_features": 12,
+        "evidence": [
+          {
+            "left_lines": [
+              15,
+              17
+            ],
+            "right_lines": [
+              15,
+              17
+            ]
+          },
+          {
+            "left_lines": [
+              22,
+              23
+            ],
+            "right_lines": [
+              18,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              23,
+              23
+            ],
+            "right_lines": [
+              19,
+              19
+            ]
+          },
+          {
+            "left_lines": [
+              23,
+              24
+            ],
+            "right_lines": [
+              26,
+              27
+            ]
+          },
+          {
+            "left_lines": [
+              27,
+              28
+            ],
+            "right_lines": [
+              19,
+              20
+            ]
+          }
+        ],
+        "flagged": false
+      }
+    }
+  ]
+}
